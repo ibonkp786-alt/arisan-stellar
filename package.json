@@ -1,0 +1,17 @@
+{
+  "name": "arisan-stellar",
+  "version": "1.0.0",
+  "description": "Arisan (rotating savings) escrow pool on Stellar testnet",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@stellar/stellar-sdk": "^17.5.0",
+    "undici": "^8.14.1"
+  },
+  "type": "module"
+}
